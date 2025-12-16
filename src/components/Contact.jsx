@@ -75,7 +75,7 @@ export default function Contact() {
 
             {/* Social Links */}
             <div className="contact-social">
-              <a href="#" className="contact-social-link">
+              <a href="#" className="https://www.linkedin.com/newsletters/sammunat-llc-7314962798629830657/">
                 <Linkedin size={20} />
               </a>
               <a href="#" className="contact-social-link">
